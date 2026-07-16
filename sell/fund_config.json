@@ -1,0 +1,16 @@
+[
+    {
+        "fund_code": "002692",
+        "fund_name": "富国创新科技混合A",
+        "buy_time": "2026-03-26 18:10:20",
+        "profit_threshold": 0.2,
+        "drawdown_threshold": 0.05
+    },
+    {
+        "fund_code": "002636",
+        "fund_name": "华夏沃利货币A",
+        "buy_time": "2026-03-17 12:10:20",
+        "profit_threshold": 0.2,
+        "drawdown_threshold": 0.05
+    }
+]
